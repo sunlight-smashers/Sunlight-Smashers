@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sunlightsmashers.com.au/sitemap.xml
